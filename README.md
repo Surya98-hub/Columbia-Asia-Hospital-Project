@@ -71,6 +71,4 @@ SQL | Power BI | Excel | DAX | Power Query | Data Cleaning | Data Transformation
 
 **Surya Jeyasubramanian**
 
-
----
 *This project was developed as part of a healthcare data analytics case study.*
